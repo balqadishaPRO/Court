@@ -1,0 +1,11 @@
+{
+  "name": "court",
+  "version": "0.1.0",
+  "description": "Settle a two-sided choice with a Supreme-Court-style trial: cited arguments, fact-check, a bench of judges, majority opinion and dissent.",
+  "author": {
+    "name": "balqadishaPRO",
+    "url": "https://github.com/balqadishaPRO"
+  },
+  "repository": "https://github.com/balqadishaPRO/Court",
+  "license": "MIT"
+}

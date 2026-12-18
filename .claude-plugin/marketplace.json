@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "court",
+  "description": "Supreme-Court-style trials for hard two-sided choices.",
+  "owner": {
+    "name": "balqadishaPRO",
+    "url": "https://github.com/balqadishaPRO"
+  },
+  "plugins": [
+    {
+      "name": "court",
+      "description": "Supreme-Court-style trial for a two-sided choice.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
